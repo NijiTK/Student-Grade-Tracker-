@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Grade Tracker</h1>
+        
+        <!-- Form Section: Where users type in data -->
+        <form id="student-form">
+            <div class="form-group">
+                <label for="student-name">Student Name:</label>
+                <input type="text" id="student-name" placeholder="Enter student name">
+            </div>
+            <div class="form-group">
+                <label for="student-grade">Grade (0 - 100):</label>
+                <input type="number" id="student-grade" placeholder="Enter grade" min="0" max="100">
+            </div>
+            <button type="submit" id="add-btn">Add Student</button>
+        </form>
+
+        <!-- Error Message Display Area -->
+        <div id="error-message" class="error-text"></div>
+
+        <!-- Grade Stats / Average Section -->
+        <div class="stats-section">
+            <h2>Average Grade: <span id="average-grade">0</span></h2>
+        </div>
+
+        <!-- Student List Display Section -->
+        <div class="list-section">
+            <h2>Student List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Grade</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="student-table-body">
+                    <!-- JavaScript will dynamically insert rows here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>ss
